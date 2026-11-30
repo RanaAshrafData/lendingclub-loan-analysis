@@ -14,7 +14,9 @@ Star schema: `FactLoans` (one row per loan) with `DimDate`, `DimGrade`, `DimPurp
 
 DAX measures cover portfolio size and funded amount, average loan size, interest rate, FICO, income and DTI, default and late rates, resolved loans, interest received, principal lost, late fees, net profit and ROI, running funded total and year-over-year growth, plus table helpers for the grade scorecards.
 
-The report uses a 5% random sample of the accepted loans (about 110,000 rows). That sample is embedded in the file, so the report opens and renders without re-running the Python or SQL steps.
+The report uses a 5% random sample of the accepted loans: 113,052 loans out of 2.26 million. That sample is embedded in the file, so the report opens and renders without re-running the Python or SQL steps.
+
+`5-LendingClub_Loan_Portfolio_preview.pdf`: PDF export of the five report pages (Overview, Risk & Default, Profitability, Geography & Purpose, Trends), for anyone who does not want to open the .pbix.
 
 ## Opening the file
 The report is saved in Power BI's enhanced report format (PBIR), so it needs a recent Power BI Desktop (2024 or later). Open the .pbix and the pages render from the embedded sample.
