@@ -8,7 +8,7 @@ How does a consumer lending book perform? This is a five-page Power BI report on
 - This is my own analysis. It is not a LendingClub product and LendingClub does not endorse it.
 
 ## Contents
-`LendingClub_Loan_Portfolio.pbix`: five-page Power BI report (Overview, Risk & Default, Profitability, Geography & Purpose, Trends).
+`4-LendingClub_Loan_Portfolio.pbix` (the report file in this repository): five-page Power BI report (Overview, Risk & Default, Profitability, Geography & Purpose, Trends).
 
 Star schema: `FactLoans` (one row per loan) with `DimDate`, `DimGrade`, `DimPurpose`, `DimState` and `DimStatus`, plus a small `TopFilter` table that drives the "Show top N" selectors on the risk and profitability pages.
 
